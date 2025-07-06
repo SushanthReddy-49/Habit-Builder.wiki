@@ -1,6 +1,6 @@
 Welcome to the Habit-Builder wiki!
 
-## **Habit Builder v1.0.0 - Initial Release**
+## **Habit Builder v1.0.0 - Initial Update**
 
 **Built a full-stack AI-powered task management app with React frontend, Node.js backend, and MongoDB Atlas database integration.** 
 
